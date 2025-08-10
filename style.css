@@ -1,0 +1,67 @@
+
+body {
+    background-color: #1a1a2e; 
+    color: #e0e0e0;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+.contenedor-principal {
+    display: flex;
+    gap: 2rem; 
+    padding: 2rem;
+    flex-wrap: wrap; 
+    justify-content: center;
+}
+
+/* --- ESTILOS DE LA TARJETA --- */
+
+
+.card1 {
+    background-color: #16213e; 
+    border: 2px solid #5372f0;
+    border-radius: 15px; 
+    padding: 1.5rem 2rem;
+    width: 280px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: 
+        transform 0.4s ease-in-out,
+        box-shadow 0.4s ease-in-out,
+        border-color 0.4s ease-in-out;
+}
+
+
+.card1:hover {
+    transform: translateY(-10px);
+    border-color: #00c2ff; 
+    box-shadow: 0 15px 30px rgba(0, 194, 255, 0.2);
+}
+
+.card1:active {
+    transform: translateY(-5px) scale(0.97);
+    transition-duration: 0.1s;
+}
+
+
+.card1 h1 {
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #5372f0; 
+    transition: color 0.4s ease-in-out; 
+}
+
+
+.card1:hover h1 {
+    color: #00c2ff; 
+}
+
+.card1 p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
